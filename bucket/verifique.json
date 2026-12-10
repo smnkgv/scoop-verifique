@@ -1,5 +1,5 @@
 {
-    "version": "0.3.8",
+    "version": "0.3.9",
     "description": "Verification queue for coding agents",
     "homepage": "https://verifique.ai",
     "license": "Apache-2.0",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/smnkgv/verifique/releases/download/v0.3.8/verifique-windows-x64.zip",
-            "hash": "7ce5fad3c54b4a3824ea7c3792f75257f2964507846ce7ff7ebea1622c4ff8f1"
+            "url": "https://github.com/smnkgv/verifique/releases/download/v0.3.9/verifique-windows-x64.zip",
+            "hash": "c48d8047b1a8078aeb45811173d4c5d3584a92ff6a001cda2023a528fc1bd5e8"
         },
         "arm64": {
-            "url": "https://github.com/smnkgv/verifique/releases/download/v0.3.8/verifique-windows-arm64.zip",
-            "hash": "8b1b40bf9a9b0ba966441811c8c6802cd3ff58c0339b9e6308349a646a5452f2"
+            "url": "https://github.com/smnkgv/verifique/releases/download/v0.3.9/verifique-windows-arm64.zip",
+            "hash": "a0fc96bfb563a629fde4b79ec4d61f9404a5e66447991a2760bda67df8116e0c"
         }
     },
     "bin": "verifique.exe",
